@@ -1,0 +1,17 @@
+* text=auto eol=lf
+*.go text
+*.py text
+*.js text
+*.cjs text
+*.css text
+*.html text
+*.json text
+*.sarif text
+*.csv text
+*.md text
+*.txt text
+*.jpg binary
+*.exe binary
+/dirsearch.exe export-ignore
+/fscan.exe export-ignore
+/fscan2.0.exe export-ignore

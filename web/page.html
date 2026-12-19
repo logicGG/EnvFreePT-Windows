@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="@@POLICY@@">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EnvFreePT · Web 安全测评工作台</title>
+<link rel="icon" href="data:,">
+<style>@@CSS@@</style>
+</head>
+<body>
+<div id="shell"><div class="starting">EnvFreePT　正在载入离线工作台…</div></div>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status" hidden></div>
+<input id="load-plan" hidden type="file" accept=".json">
+<input id="load-case" hidden type="file" accept=".json">
+<noscript>本地工作台需要浏览器支持 JavaScript。请使用受支持的系统浏览器或查看随附的示例报告。</noscript>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

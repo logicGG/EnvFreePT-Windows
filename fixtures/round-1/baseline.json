@@ -1,0 +1,27 @@
+{
+  "format": "eft.baseline/1",
+  "sampleVersion": "2.4.0",
+  "records": [
+    {
+      "id": "change_record",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "id": "account_review",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "id": "audit_retention_days",
+      "op": "gte",
+      "expected": 180,
+      "observed": 90
+    },
+    {
+      "id": "recovery_record",
+      "expected": true,
+      "observed": true
+    }
+  ]
+}

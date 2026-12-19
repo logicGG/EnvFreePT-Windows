@@ -1,0 +1,47 @@
+# Local builds, caches and reports
+/dist/
+/build/
+/out/
+/EnvFreePT
+/EnvFreePT.html
+*.exe
+*.app/
+*.test
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.venv/
+node_modules/
+coverage.out
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep real projects and output files outside this repository.
+/private/
+/cases/
+/evidence/
+/reports/
+*.eft.json
+*.locked.eft.json
+*.sarif
+*.har
+*.pdf
+*.docx
+*.xlsx
+*.zip
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+
+# Public, synthetic teaching cases only.
+!/fixtures/demo-first.eft.json
+!/fixtures/demo-retest.eft.json
+!/fixtures/demo-gaps.eft.json
+!/fixtures/round-1/review.sarif
+!/fixtures/round-2/review.sarif
+!/fixtures/gaps/review.sarif

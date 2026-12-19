@@ -1,0 +1,11 @@
+{
+  "format": "eft.coverage/1",
+  "sampleVersion": "2.4.0",
+  "records": [
+    {"id": "WEB-01", "status": "done", "openFindings": 0, "disputed": 0},
+    {"id": "WEB-02", "status": "done", "openFindings": 1, "disputed": 0},
+    {"id": "WEB-03", "status": "partial", "openFindings": 0, "disputed": 1},
+    {"id": "WEB-04", "status": "blocked", "openFindings": 0, "disputed": 0},
+    {"id": "WEB-05", "status": "skipped", "openFindings": 0, "disputed": 0}
+  ]
+}

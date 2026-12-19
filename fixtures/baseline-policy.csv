@@ -1,0 +1,5 @@
+policyId,id,op,type,expected
+QH-01-r3,change_record,eq,boolean,true
+QH-01-r3,account_review,eq,boolean,true
+QH-01-r3,audit_retention_days,gte,number,180
+QH-01-r3,recovery_record,eq,boolean,true

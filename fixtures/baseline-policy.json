@@ -1,0 +1,10 @@
+{
+  "format": "eft.policy/1",
+  "policyId": "QH-01-r3",
+  "records": [
+    {"id":"change_record","op":"eq","expected":true},
+    {"id":"account_review","op":"eq","expected":true},
+    {"id":"audit_retention_days","op":"gte","expected":180},
+    {"id":"recovery_record","op":"eq","expected":true}
+  ]
+}

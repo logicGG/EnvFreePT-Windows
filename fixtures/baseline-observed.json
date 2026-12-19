@@ -1,0 +1,11 @@
+{
+  "format": "eft.observed/1",
+  "policyId": "QH-01-r3",
+  "sampleVersion": "2.4.0",
+  "records": [
+    {"id":"change_record","observed":true},
+    {"id":"account_review","observed":true},
+    {"id":"audit_retention_days","observed":90},
+    {"id":"recovery_record","observed":true}
+  ]
+}

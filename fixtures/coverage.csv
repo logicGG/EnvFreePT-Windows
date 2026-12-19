@@ -1,0 +1,6 @@
+sampleVersion,id,status,openFindings,disputed
+2.4.0,WEB-01,done,0,0
+2.4.0,WEB-02,done,1,0
+2.4.0,WEB-03,partial,0,1
+2.4.0,WEB-04,blocked,0,0
+2.4.0,WEB-05,skipped,0,0
